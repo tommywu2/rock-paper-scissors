@@ -1,5 +1,5 @@
 function getComputerChoice() {
-    let random = Math.floor(Math.random() * 3)
+    let random = Math.floor(Math.random() * 3);
     switch(random) {
         case 0:
             return "rock";
@@ -10,4 +10,8 @@ function getComputerChoice() {
     }
 }
 
-console.log(getComputerChoice());
+function getHumanChoice() {
+    prompt("Enter move:");
+}
+
+console.log(getHumanChoice());

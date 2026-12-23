@@ -16,5 +16,5 @@ function getComputerChoice() {
 }
 
 function getHumanChoice() {
-    prompt("Enter move:");
+    return prompt("Enter move:");
 }

@@ -2,13 +2,34 @@
 let humanScore = 0;
 let computerScore = 0;
 
-// Main
-const humanSelection = getHumanChoice();
-const computerSelection = getComputerChoice();
+let humanSelection;
+let computerSelection;
 
-playRound(humanSelection, computerSelection);
+// Main
+playGame();
 
 // Functions
+function playGame() {
+    humanScore = 0;
+    computerScore = 0;
+
+    for (i = 0; i < 5; i++) {
+        humanSelection = getHumanChoice();
+        computerSelection = getComputerChoice();
+        playRound(humanSelection, computerSelection);
+    }
+
+    if (humanScore > computerScore) {
+        console.log("You win the game!");
+    }
+    else if (humanScore < computerScore) {
+        console.log("You lose the game!");
+    }
+    else {
+        console.log("You draw the game!");
+    }
+}
+
 function playRound(humanChoice, computerChoice) {
     humanChoice = humanChoice.toLowerCase(); // Makes the player's input case-insensitive because the same word can be typed differently.
     if (humanChoice === "rock") {

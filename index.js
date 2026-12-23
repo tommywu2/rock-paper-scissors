@@ -1,3 +1,8 @@
+// Variables
+let humanScore = 0;
+let computerScore = 0;
+
+// Functions
 function getComputerChoice() {
     let random = Math.floor(Math.random() * 3);
     switch(random) {
@@ -13,5 +18,3 @@ function getComputerChoice() {
 function getHumanChoice() {
     prompt("Enter move:");
 }
-
-console.log(getHumanChoice());
